@@ -1,7 +1,7 @@
 const translations = {
   pt: {
-    title: 'Styke Vizualizer | Visualizador de áudio para Windows',
-    description: 'Styke Vizualizer, visualizador de áudio flutuante para Windows. Explore os modos Spectrum, Wave e Pulse.',
+    title: 'Iris Visualizer | Visualizador de áudio para Windows',
+    description: 'Iris Visualizer, visualizador de áudio flutuante para Windows. Explore os modos Spectrum, Wave e Pulse.',
     navigation: 'Navegação principal',
     language: 'Idioma',
     modes: 'Modos da demonstração',
@@ -25,16 +25,16 @@ const translations = {
     audioDetail: 'Visualize músicas, vídeos e jogos. Ajuste o subgrave para dar espaço à batida no modo Pulse.',
     floating: 'Sempre à mão',
     floatingDetail: 'Mova o painel pela tela, fixe-o acima dos apps e ajuste a sensibilidade ao seu gosto.',
-    downloadTitle: 'Instale o Styke Vizualizer',
-    installDetail: 'Baixe o instalador x64, execute-o e abra o Styke no Windows.',
+    downloadTitle: 'Instale o Iris Visualizer',
+    installDetail: 'Baixe o instalador x64, execute-o e abra o Iris no Windows.',
     pending: 'Download público em preparação.',
     releases: 'Versões no GitHub',
     license: 'Licença',
     support: 'Apoiar no Patreon'
   },
   en: {
-    title: 'Styke Vizualizer | Audio visualizer for Windows',
-    description: 'Styke Vizualizer is a floating audio visualizer for Windows. Explore Spectrum, Wave and Pulse.',
+    title: 'Iris Visualizer | Audio visualizer for Windows',
+    description: 'Iris Visualizer is a floating audio visualizer for Windows. Explore Spectrum, Wave and Pulse.',
     navigation: 'Main navigation',
     language: 'Language',
     modes: 'Demo modes',
@@ -58,8 +58,8 @@ const translations = {
     audioDetail: 'Visualize music, videos and games. Dial back the sub-bass to bring out the beat in Pulse mode.',
     floating: 'Always within reach',
     floatingDetail: 'Move the panel, pin it above other apps and adjust the sensitivity to your taste.',
-    downloadTitle: 'Install Styke Vizualizer',
-    installDetail: 'Download the x64 installer, run it and open Styke on Windows.',
+    downloadTitle: 'Install Iris Visualizer',
+    installDetail: 'Download the x64 installer, run it and open Iris on Windows.',
     pending: 'Public download coming soon.',
     releases: 'Releases on GitHub',
     license: 'License',
@@ -186,7 +186,7 @@ for (const button of modeButtons) {
 for (const button of languageButtons) {
   button.addEventListener('click', () => {
     setLanguage(button.dataset.language);
-    try { localStorage.setItem('styke-language', language); } catch {}
+    try { localStorage.setItem('iris-language', language); } catch {}
   });
 }
 play.addEventListener('click', () => setPlaying(!playing));
@@ -194,7 +194,7 @@ document.addEventListener('visibilitychange', () => {
   if (document.hidden && playing) setPlaying(false);
 });
 
-const { repository, asset, patreon } = window.stykeSite;
+const { repository, asset, patreon } = window.irisSite;
 if (/^[\w-]+\/[\w.-]+$/.test(repository) && /^[\w.-]+\.exe$/.test(asset)) {
   const releases = 'https://github.com/' + repository + '/releases';
   const releaseLink = document.querySelector('#release-link');
@@ -220,7 +220,7 @@ if (/^https:\/\/(?:www\.)?patreon\.com\//i.test(patreon)) {
 }
 
 try {
-  if (localStorage.getItem('styke-language') === 'en') language = 'en';
+  if (localStorage.getItem('iris-language') === 'en') language = 'en';
 } catch {}
 setLanguage(language);
 draw();

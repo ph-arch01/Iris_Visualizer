@@ -1,5 +1,5 @@
-window.stykeSite = {
+window.irisSite = {
   repository: 'ph-arch01/Styke-Vizualizer',
-  asset: 'Styke-Vizualizer-Windows-x64.exe',
+  asset: 'Iris-Visualizer-Windows-x64.exe',
   patreon: ''
 };

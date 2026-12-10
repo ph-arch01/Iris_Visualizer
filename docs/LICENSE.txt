@@ -1,6 +1,6 @@
-﻿STYKE VIZUALIZER - END-USER LICENSE
+IRIS VISUALIZER - END-USER LICENSE
 Copyright © 2026 Ph_01_p. All rights reserved.
 
-Ph_01_p grants you a limited, non-exclusive, non-transferable license to install and use this version of Styke Vizualizer under these terms. Ownership of the software remains with its respective rights holders.
-Except where applicable law permits, you must obtain prior written permission from Ph_01_p to modify, adapt, repackage, or create derivative versions of Styke Vizualizer, make copies of the app available or redistribute them, or remove copyright notices. You may share the official download link.
+Ph_01_p grants you a limited, non-exclusive, non-transferable license to install and use this version of Iris Visualizer under these terms. Ownership of the software remains with its respective rights holders.
+Except where applicable law permits, you must obtain prior written permission from Ph_01_p to modify, adapt, repackage, or create derivative versions of Iris Visualizer, make copies of the app available or redistribute them, or remove copyright notices. You may share the official download link.
 Third-party components are distributed under their own licenses. These terms preserve the rights granted under those licenses and applicable law.
