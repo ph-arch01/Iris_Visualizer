@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Styke Vizualizer, visualizador de áudio flutuante para Windows. Explore os modos Spectrum, Wave e Pulse." data-text="description">
+  <meta name="theme-color" content="#101014">
+  <link rel="icon" href="styke.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site-config.js"></script>
+  <script defer src="site.js"></script>
+  <title>Styke Vizualizer | Visualizador de áudio para Windows</title>
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="#inicio"><img src="styke.png" width="36" height="36" alt="">Styke Vizualizer</a>
+    <nav aria-label="Navegação principal" data-label="navigation">
+      <a href="#demo" data-text="demo">Demo</a>
+      <a href="#recursos" data-text="features">Recursos</a>
+    </nav>
+    <div class="language" role="group" aria-label="Idioma" data-label="language">
+      <button type="button" data-language="pt" lang="pt-BR" aria-label="Português" aria-pressed="true">PT</button>
+      <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="inicio" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="platform" data-text="platform">VISUALIZADOR DE ÁUDIO PARA WINDOWS</p>
+        <h1 id="hero-title" data-text="headline">O som ganha <em>forma.</em></h1>
+        <p class="intro" data-text="intro">Um visualizador flutuante que reage ao áudio do seu PC, com vidro ao vivo e três formas de acompanhar o som.</p>
+        <div class="hero-actions">
+          <a class="primary" data-download href="#baixar">
+            <span class="windows" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span data-text="download">Baixar para Windows</span>
+          </a>
+          <a class="quiet" href="#demo" data-text="tryDemo">Testar demo</a>
+        </div>
+        <p class="fineprint">Windows <span aria-hidden="true">·</span> x64</p>
+      </div>
+
+      <figure id="demo" class="demo" aria-labelledby="demo-title">
+        <div class="scene">
+          <div class="scene-top">
+            <span id="demo-title" data-text="preview">DEMONSTRAÇÃO</span>
+            <button type="button" id="play" aria-pressed="false"><span id="play-symbol" aria-hidden="true">▶</span> <span id="play-label">Animar</span></button>
+          </div>
+          <div class="widget">
+            <div class="widget-title"><img src="styke.png" width="25" height="25" alt="">Styke Vizualizer</div>
+            <canvas id="visual" aria-hidden="true" width="640" height="272"></canvas>
+            <div class="mode-picker" role="group" aria-label="Modos da demonstração" data-label="modes">
+              <button type="button" data-mode="spectrum" aria-pressed="false">Spectrum</button>
+              <button type="button" data-mode="wave" aria-pressed="false">Wave</button>
+              <button type="button" data-mode="pulse" aria-pressed="true">Pulse</button>
+            </div>
+          </div>
+        </div>
+        <figcaption id="mode-description">Anéis que pulsam com a batida.</figcaption>
+      </figure>
+    </section>
+
+    <section id="recursos" class="features" aria-labelledby="features-title">
+      <h2 id="features-title" data-text="featuresTitle">Do seu jeito, na sua tela.</h2>
+      <div class="feature-grid">
+        <article>
+          <div class="feature-icon glass-icon" aria-hidden="true"></div>
+          <h3 data-text="glass">Vidro ao vivo</h3>
+          <p data-text="glassDetail">O fundo do painel acompanha as janelas abertas, com desfoque e refração colorida nas bordas.</p>
+        </article>
+        <article>
+          <div class="feature-icon bars-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <h3 data-text="audio">Áudio do sistema</h3>
+          <p data-text="audioDetail">Visualize músicas, vídeos e jogos. Ajuste o subgrave para dar espaço à batida no modo Pulse.</p>
+        </article>
+        <article>
+          <div class="feature-icon floating-icon" aria-hidden="true"></div>
+          <h3 data-text="floating">Sempre à mão</h3>
+          <p data-text="floatingDetail">Mova o painel pela tela, fixe-o acima dos apps e ajuste a sensibilidade ao seu gosto.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="baixar" class="download-panel" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title" data-text="downloadTitle">Instale o Styke Vizualizer</h2>
+        <p data-text="installDetail">Baixe o instalador x64, execute-o e abra o Styke no Windows.</p>
+      </div>
+      <div class="download-actions">
+        <a class="primary" id="get-installer" data-download hidden><span data-text="download">Baixar para Windows</span></a>
+        <p id="download-status" role="status" data-text="pending">Download público em preparação.</p>
+        <a class="quiet" id="release-link" hidden data-text="releases">Versões no GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>© 2026 Ph_01_p</p>
+    <a href="LICENSE.txt" data-text="license">Licença</a>
+    <a id="support" hidden data-text="support">Apoiar no Patreon</a>
+  </footer>
+  <noscript><p class="wrap">Ative o JavaScript para usar a demonstração e os controles de idioma. / Enable JavaScript to use the demo and language controls.</p></noscript>
+</body>
+</html>
