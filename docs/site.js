@@ -200,18 +200,11 @@ if (/^[\w-]+\/[\w.-]+$/.test(repository) && /^[\w.-]+\.exe$/.test(asset)) {
   const releaseLink = document.querySelector('#release-link');
   releaseLink.href = releases;
   releaseLink.hidden = false;
-  const endpoint = 'https://api.github.com/repos/' + repository + '/releases/latest';
-  fetch(endpoint, { signal: AbortSignal.timeout(5000) }).then(async response => {
-    if (!response.ok) return;
-    const release = await response.json();
-    const available = release.assets?.find(file => file.name === asset);
-    if (!available) return;
-    for (const link of document.querySelectorAll('[data-download]')) {
-      link.href = releases + '/latest/download/' + encodeURIComponent(asset);
-      link.hidden = false;
-    }
-    document.querySelector('#download-status').hidden = true;
-  }).catch(() => {});
+  for (const link of document.querySelectorAll('[data-download]')) {
+    link.href = releases + '/latest/download/' + encodeURIComponent(asset);
+    link.hidden = false;
+  }
+  document.querySelector('#download-status').hidden = true;
 }
 if (/^https:\/\/(?:www\.)?patreon\.com\//i.test(patreon)) {
   const support = document.querySelector('#support');
